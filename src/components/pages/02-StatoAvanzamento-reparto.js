@@ -237,7 +237,7 @@ function StatoAvanzamentoReparti() {
   };
 
   useEffect(() => {
-    if (RepartoName === 'service') {
+    if (RepartoName === 'service' || RepartoName === 'manuali') {
       setConfrontoConTrello(false);
     }
   }, [RepartoName]);
@@ -680,7 +680,7 @@ function StatoAvanzamentoReparti() {
     const shouldShow = warningActivities.length > 0 || unfinishedActivities.length > 0;
 
     // Escludi commesse R- e M- se disabilitate e siamo nel reparto software
-    if (RepartoName === 'software') {
+    if (RepartoName === 'software' || RepartoName === 'manuali') {
       if (commessa.numero_commessa.startsWith('R-') && !filterR) {
         return false;
       }
@@ -1471,7 +1471,7 @@ function StatoAvanzamentoReparti() {
               Allarme consegna nella settimana
             </label>
 
-            {RepartoName === 'software' && (
+            {['software', 'manuali'].includes(RepartoName) && (
               <>
                 <label>
                   <input

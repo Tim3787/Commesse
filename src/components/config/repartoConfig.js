@@ -442,42 +442,42 @@ export const repartoIndicators = {
     /* ELETTRICO */
     {
       otherReparto: 'elettrico',
-      whenStates: ['Macchina in cablaggio', 'Cablaggio iniziato'],
+      whenStates: ['Lavorazione in corso', 'Lavorazione terminata'],
       icon: iconDev,
-      title: 'Macchina in cablaggio',
-      text: 'Macchina in cablaggio',
-      showText: true,
-    },
-
-    {
-      otherReparto: 'elettrico',
-      whenStates: [' Prep. scheda lavoro'],
-      icon: iconDev,
-      title: 'Elettrico in preparazione',
-      text: 'Elettrico in preparazione',
-      showText: true,
-    },
-
-    {
-      otherReparto: 'elettrico',
-      whenStates: ['Bm in preparazione'],
-      icon: iconDev,
-      title: 'Bm in preparazione',
-      text: 'Bm in preparazione',
+      title: 'Elettrico: Macchina in cablaggio',
+      text: 'Elettrico: Macchina in cablaggio',
       showText: true,
     },
 
     {
       otherReparto: 'elettrico',
       whenStates: [
-        'Completate',
-        'Macchina in smontaggio',
-        'Macchina in collaudo',
-        'Cablaggio terminato',
+        ' Controllo / Prep. Lavoro',
+        'Inizio preparazione',
+        'Pronte per preparazione',
+        'Fine preparazione',
       ],
+      icon: iconDev,
+      title: 'Elettrico:in preparazione',
+      text: 'Elettrico: in preparazione',
+      showText: true,
+    },
+
+    {
+      otherReparto: 'elettrico',
+      whenStates: ['Smontaggio / archiviazione scheda lavoro'],
+      icon: iconDev,
+      title: 'Elettrico: Smontaggio',
+      text: 'Elettrico: Smontaggio',
+      showText: true,
+    },
+
+    {
+      otherReparto: 'elettrico',
+      whenStates: ['Completate'],
       icon: iconDone,
-      title: 'Elettrico completato',
-      text: 'Elettrico completato',
+      title: 'Elettrico: Completata',
+      text: 'Elettrico: Completata',
       showText: true,
     },
 
@@ -672,39 +672,36 @@ export const repartoIndicators = {
       showText: true,
     },
 
+    /* ELETTRICO */
     {
       otherReparto: 'elettrico',
-      whenStates: ['Macchina in cablaggio'],
+      whenStates: ['Lavorazione in corso', 'Lavorazione terminata'],
       icon: iconDev,
-      title: 'Macchina in cablaggio',
-      text: 'Macchina in cablaggio',
+      title: 'Elettrico: Macchina in cablaggio',
+      text: 'Elettrico: Macchina in cablaggio',
       showText: true,
     },
 
     {
       otherReparto: 'elettrico',
-      whenStates: ['Bm in preparazione', 'Bm pronto'],
+      whenStates: [
+        ' Controllo / Prep. Lavoro',
+        'Inizio preparazione',
+        'Pronte per preparazione',
+        'Fine preparazione',
+      ],
       icon: iconDev,
-      title: 'Preparazione materiale elettrico',
-      text: 'Preparazione materiale elettrico',
+      title: 'Elettrico:in preparazione',
+      text: 'Elettrico: in preparazione',
       showText: true,
     },
 
     {
       otherReparto: 'elettrico',
-      whenStates: ['Macchina in collaudo'],
+      whenStates: ['Smontaggio / archiviazione scheda lavoro'],
       icon: iconDev,
-      title: 'Collaudo elettrico',
-      text: 'Collaudo elettrico',
-      showText: true,
-    },
-
-    {
-      otherReparto: 'elettrico',
-      whenStates: ['Macchina in smontaggio'],
-      icon: iconDev,
-      title: 'Macchina in smontaggio',
-      text: 'Macchina in smontaggio',
+      title: 'Elettrico: Smontaggio',
+      text: 'Elettrico: Smontaggio',
       showText: true,
     },
 
@@ -712,8 +709,8 @@ export const repartoIndicators = {
       otherReparto: 'elettrico',
       whenStates: ['Completate'],
       icon: iconDone,
-      title: 'Elettrico completato',
-      text: 'Elettrico completato',
+      title: 'Elettrico: Completata',
+      text: 'Elettrico: Completata',
       showText: true,
     },
   ],
@@ -759,57 +756,36 @@ export const repartoIndicators = {
       text: 'Collaudo terminato',
       showText: true,
     },
-
     /* ELETTRICO */
     {
       otherReparto: 'elettrico',
-      whenStates: ['Macchina in cablaggio'],
+      whenStates: ['Lavorazione in corso', 'Lavorazione terminata'],
       icon: iconDev,
-      title: 'Macchina in cablaggio',
-      text: 'Macchina in cablaggio',
-      showText: true,
-    },
-    {
-      otherReparto: 'elettrico',
-      whenStates: ['Bm in preparazione'],
-      icon: iconDev,
-      title: 'Bm in preparazione',
-      text: 'Bm in preparazione',
-      showText: true,
-    },
-    {
-      otherReparto: 'elettrico',
-      whenStates: ['Macchina in cablaggio'],
-      icon: iconDev,
-      title: 'Macchina in cablaggio',
-      text: 'Macchina in cablaggio',
+      title: 'Elettrico: Macchina in cablaggio',
+      text: 'Elettrico: Macchina in cablaggio',
       showText: true,
     },
 
     {
       otherReparto: 'elettrico',
-      whenStates: ['Bm pronto'],
+      whenStates: [
+        ' Controllo / Prep. Lavoro',
+        'Inizio preparazione',
+        'Pronte per preparazione',
+        'Fine preparazione',
+      ],
       icon: iconDev,
-      title: 'BM pronto',
-      text: 'BM pronto',
+      title: 'Elettrico:in preparazione',
+      text: 'Elettrico: in preparazione',
       showText: true,
     },
 
     {
       otherReparto: 'elettrico',
-      whenStates: ['Macchina in collaudo'],
+      whenStates: ['Smontaggio / archiviazione scheda lavoro'],
       icon: iconDev,
-      title: 'Collaudo elettrico',
-      text: 'Collaudo elettrico',
-      showText: true,
-    },
-
-    {
-      otherReparto: 'elettrico',
-      whenStates: ['Macchina in smontaggio'],
-      icon: iconDev,
-      title: 'Macchina in smontaggio',
-      text: 'Macchina in smontaggio',
+      title: 'Elettrico: Smontaggio',
+      text: 'Elettrico: Smontaggio',
       showText: true,
     },
 
@@ -817,8 +793,8 @@ export const repartoIndicators = {
       otherReparto: 'elettrico',
       whenStates: ['Completate'],
       icon: iconDone,
-      title: 'Elettrico completato',
-      text: 'Elettrico completato',
+      title: 'Elettrico: Completata',
+      text: 'Elettrico: Completata',
       showText: true,
     },
 
@@ -845,6 +821,91 @@ export const repartoIndicators = {
       icon: iconOk,
       title: 'Smontaggio completato',
       text: 'Smontaggio completato',
+      showText: true,
+    },
+  ],
+
+  manuali: [
+    /* ELETTRICO */
+    {
+      otherReparto: 'elettrico',
+      whenStates: ['Lavorazione in corso', 'Lavorazione terminata'],
+      icon: iconDev,
+      title: 'Elettrico: Macchina in cablaggio',
+      text: 'Elettrico: Macchina in cablaggio',
+      showText: true,
+    },
+
+    {
+      otherReparto: 'elettrico',
+      whenStates: [
+        ' Controllo / Prep. Lavoro',
+        'Inizio preparazione',
+        'Pronte per preparazione',
+        'Fine preparazione',
+      ],
+      icon: iconDev,
+      title: 'Elettrico:in preparazione',
+      text: 'Elettrico: in preparazione',
+      showText: true,
+    },
+
+    {
+      otherReparto: 'elettrico',
+      whenStates: ['Smontaggio / archiviazione scheda lavoro'],
+      icon: iconDev,
+      title: 'Elettrico: Smontaggio',
+      text: 'Elettrico: Smontaggio',
+      showText: true,
+    },
+
+    {
+      otherReparto: 'elettrico',
+      whenStates: ['Completate'],
+      icon: iconDone,
+      title: 'Elettrico: Completata',
+      text: 'Elettrico: Completata',
+      showText: true,
+    },
+    /* SOFTWARE */
+    {
+      otherReparto: 'software',
+      whenStates: ['sviluppo'],
+      icon: iconDev,
+      title: 'Software in sviluppo',
+      text: 'Sviluppo software',
+      showText: true,
+    },
+    {
+      otherReparto: 'software',
+      whenStates: ['Pronta per collaudo'],
+      icon: iconOk,
+      title: 'Software completato',
+      text: 'Software completato',
+      showText: true,
+    },
+    {
+      otherReparto: 'software',
+      whenStates: ['No software'],
+      icon: iconOk,
+      title: 'No software',
+      text: 'No software',
+      showText: true,
+    },
+    {
+      otherReparto: 'software',
+      whenStates: ['Collaudo'],
+      icon: iconWIP,
+      title: 'Collaudo in corso',
+      text: 'Collaudo in corso',
+      showText: true,
+    },
+    {
+      otherReparto: 'software',
+      whenStates: ['Collaudo terminato'],
+      icon: iconDone,
+      title: 'Collaudo terminato',
+      text: 'Collaudo terminato',
       showText: true,
     },
   ],

@@ -219,6 +219,11 @@ function Navbar({ isAuthenticated, userRole, handleLogout }) {
         ],
       },
       {
+        label: 'REP.MANUALI',
+        icon: faScrewdriverWrench,
+        links: [{ to: '/StatoAvanzamento/manuali', label: 'STATO AVANZAMENTO', icon: faChartBar }],
+      },
+      {
         label: 'GESTIONE COMMESSE',
         icon: faCalendarAlt,
         links: [
