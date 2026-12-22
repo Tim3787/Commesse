@@ -252,6 +252,15 @@ export const repartoConfig = {
       analisi: ['E: Analisi documentazione'],
     },
   },
+
+  manuali: {
+    RepartoID: 19,
+    RepartoName: 'manuali',
+    defaultServiceResourceId: 99, // ID della risorsa di default per "quadristi"
+    boardId: '606efd4d2898f5705163448f',
+    accoppiamentoStati: {},
+  },
+
   tecnicoelettrico: {
     RepartoID: 14,
     RepartoName: 'tecnico elettrico',
